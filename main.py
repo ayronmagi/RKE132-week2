@@ -29,7 +29,7 @@ elif money == 2500:
 
 
 #Sammulugeja
-goal=10000
+""" goal=10000
 steps= int(input("Mitu sammu oled juba teinud? "))
 percent= (steps/goal) * 100
 print (f"{percent}%")
@@ -40,5 +40,5 @@ elif percent < 75:
 elif percent < 100:
     print ("Peaaegu kohal!")
 else:
-    print ("Oled eesmärgi täitnud, Õnnitlused!")
+    print ("Oled eesmärgi täitnud, Õnnitlused!") """
 
